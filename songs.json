@@ -1,0 +1,98 @@
+[
+    {
+        "id": 1,
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "file": "assets/songs/blinding-lights.mp3",
+        "albumArt": "assets/albums/blinding-lights.jpg",
+        "favorite": false
+    },
+    {
+        "id": 2,
+        "title": "Shape of You",
+        "artist": "Ed Sheeran",
+        "file": "assets/songs/shape-of-you.mp3",
+        "albumArt": "assets/albums/shape-of-you.jpg",
+        "favorite": false
+    },
+    {
+        "id": 3,
+        "title": "Dance Monkey",
+        "artist": "Tones and I",
+        "file": "assets/songs/dance-monkey.mp3",
+        "albumArt": "assets/albums/dance-monkey.jpg",
+        "favorite": false
+    },
+    {
+        "id": 4,
+        "title": "Someone You Loved",
+        "artist": "Lewis Capaldi",
+        "file": "assets/songs/someone-you-loved.mp3",
+        "albumArt": "assets/albums/someone-you-loved.jpg",
+        "favorite": false
+    },
+    {
+        "id": 5,
+        "title": "Bad Guy",
+        "artist": "Billie Eilish",
+        "file": "assets/songs/bad-guy.mp3",
+        "albumArt": "assets/albums/bad-guy.jpg",
+        "favorite": false
+    },
+    {
+        "id": 6,
+        "title": "Watermelon Sugar",
+        "artist": "Harry Styles",
+        "file": "assets/songs/watermelon-sugar.mp3",
+        "albumArt": "assets/albums/watermelon-sugar.jpg",
+        "favorite": false
+    },
+    {
+        "id": 7,
+        "title": "Levitating",
+        "artist": "Dua Lipa",
+        "file": "assets/songs/levitating.mp3",
+        "albumArt": "assets/albums/levitating.jpg",
+        "favorite": false
+    },
+    {
+        "id": 8,
+        "title": "Stay",
+        "artist": "The Kid LAROI & Justin Bieber",
+        "file": "assets/songs/stay.mp3",
+        "albumArt": "assets/albums/stay.jpg",
+        "favorite": false
+    },
+    {
+        "id": 9,
+        "title": "Heat Waves",
+        "artist": "Glass Animals",
+        "file": "assets/songs/heat-waves.mp3",
+        "albumArt": "assets/albums/heat-waves.jpg",
+        "favorite": false
+    },
+    {
+        "id": 10,
+        "title": "drivers license",
+        "artist": "Olivia Rodrigo",
+        "file": "assets/songs/drivers-license.mp3",
+        "albumArt": "assets/albums/drivers-license.jpg",
+        "favorite": false
+    },
+    {
+        "id": 11,
+        "title": "Peaches",
+        "artist": "Justin Bieber",
+        "file": "assets/songs/peaches.mp3",
+        "albumArt": "assets/albums/peaches.jpg",
+        "favorite": false
+    },
+    {
+        "id": 12,
+        "title": "Montero",
+        "artist": "Lil Nas X",
+        "file": "assets/songs/montero.mp3",
+        "albumArt": "assets/albums/montero.jpg",
+        "favorite": false
+    }
+]

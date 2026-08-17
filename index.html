@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="logo">
+                <h1>🎵 Music Player</h1>
+            </div>
+            <ul class="nav-tabs">
+                <li class="nav-tab active" data-tab="all-songs">
+                    <span class="tab-icon">📋</span>
+                    <span>All Songs</span>
+                </li>
+                <li class="nav-tab" data-tab="recently-played">
+                    <span class="tab-icon">🕐</span>
+                    <span>Recently Played</span>
+                </li>
+                <li class="nav-tab" data-tab="favorites">
+                    <span class="tab-icon">❤️</span>
+                    <span>Favorites</span>
+                </li>
+            </ul>
+            <div class="visitor-counter">
+                <span>Visitors: <span id="visitor-count">0</span></span>
+            </div>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search songs by title or artist...">
+                <button id="voice-search-btn" class="voice-search-btn" title="Voice Search">
+                    <span>🎤</span>
+                </button>
+            </div>
+
+            <!-- Playlist Container -->
+            <div class="playlist-container">
+                <div id="playlist" class="playlist">
+                    <!-- Songs will be dynamically rendered here -->
+                </div>
+                <div id="no-results" class="no-results" style="display: none;">
+                    <p>No songs found matching your search.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Now Playing Panel -->
+        <aside class="now-playing-panel">
+            <div class="album-art-container">
+                <img id="album-art" src="assets/default-album.png" alt="Album Art" class="album-art">
+            </div>
+            <div class="song-info">
+                <h2 id="song-title">No song selected</h2>
+                <p id="song-artist">Select a song to play</p>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <span id="current-time" class="time">0:00</span>
+                <input type="range" id="progress-bar" class="progress-bar" min="0" max="100" value="0">
+                <span id="duration" class="time">0:00</span>
+            </div>
+
+            <!-- Playback Controls -->
+            <div class="controls">
+                <button id="shuffle-btn" class="control-btn" title="Shuffle">
+                    <span>🔀</span>
+                </button>
+                <button id="prev-btn" class="control-btn" title="Previous">
+                    <span>⏮️</span>
+                </button>
+                <button id="play-btn" class="control-btn play-btn" title="Play/Pause">
+                    <span>▶️</span>
+                </button>
+                <button id="next-btn" class="control-btn" title="Next">
+                    <span>⏭️</span>
+                </button>
+                <button id="repeat-btn" class="control-btn" title="Repeat">
+                    <span>🔁</span>
+                </button>
+            </div>
+
+            <!-- Volume Control -->
+            <div class="volume-container">
+                <button id="mute-btn" class="volume-btn" title="Mute/Unmute">
+                    <span>🔊</span>
+                </button>
+                <input type="range" id="volume-slider" class="volume-slider" min="0" max="100" value="80">
+            </div>
+
+            <!-- Favorite Toggle -->
+            <button id="favorite-btn" class="favorite-btn" title="Add to Favorites">
+                <span>🤍</span>
+            </button>
+        </aside>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="audio-player"></audio>
+
+    <!-- Voice Search Status -->
+    <div id="voice-status" class="voice-status"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
